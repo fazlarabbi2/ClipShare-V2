@@ -1,0 +1,49 @@
+﻿@model Register_vm
+
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="d-flex justify-content-center">
+    <div class="col-lg-5">
+        <main class="form-signin">
+            <form method="post">
+                <div class="text-center mt-5 mb-3">
+                    <h1 class="h3 font-weight-normal">
+                        Signup today to watch free <span class="text-danger">Clips</span>
+                    </h1>
+                </div>
+
+                <div class="form-floating mt-5 mb-3">
+                    <input asp-for="Name" class="form-control"/>
+                    <label asp-for="Name"></label>
+                    @Html.ValidationMessageFor(m => m.Name, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input asp-for="Email" class="form-control"/>
+                    <label asp-for="Email"></label>
+                    @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input type="password" asp-for="Password" class="form-control"/>
+                    <label asp-for="Password"></label>
+                    @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input type="password" asp-for="ConfirmPassword" class="form-control"/>
+                    <label asp-for="ConfirmPassword"></label>
+                    @Html.ValidationMessageFor(m => m.ConfirmPassword, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="d-grid mt-4 px-1">
+                    <button class="btn btn-lg btn-warning">
+                        Register
+                    </button>
+                </div>
+            </form>
+        </main>
+    </div>
+</div>

@@ -1,0 +1,38 @@
+﻿@model Login_vm
+
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="d-flex justify-content-center">
+    <div class="col-lg-5">
+        <main class="form-signin">
+            <form method="post">
+                <input type="text" hidden asp-for="ReturnUrl"/>
+
+                <div class="text-center mt-5 mb-3">
+                    <h3 class="mb-3 font-weight-normal">Login</h3>
+                </div>
+
+                <div class="form-floating mt-5 mb-3">
+                    <input asp-for="UserName" class="form-control"/>
+                    <label asp-for="UserName"></label>
+                    @Html.ValidationMessageFor(m => m.UserName, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="form-floating mt-5 mb-3">
+                    <input type="password" asp-for="Password" class="form-control"/>
+                    <label asp-for="Password"></label>
+                    @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-danger" })
+                </div>
+
+                <div class="d-grid mt-4 px-1">
+                    <button class="btn btn-lg btn-info">
+                        Login
+                    </button>
+                </div>
+            </form>
+        </main>
+    </div>
+</div>

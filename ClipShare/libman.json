@@ -1,0 +1,26 @@
+{
+  "version": "3.0",
+  "defaultProvider": "cdnjs",
+  "libraries": [
+    {
+      "library": "bootswatch@5.3.8",
+      "destination": "wwwroot/lib/bootswatch/",
+      "files": [
+        "sandstone/bootstrap.css",
+        "sandstone/bootstrap.min.css",
+        "sandstone/bootstrap.min.css.map",
+        "sandstone/bootstrap.rtl.css",
+        "sandstone/bootstrap.rtl.min.css",
+        "sandstone/bootstrap.rtl.min.css.map"
+      ]
+    },
+    {
+      "library": "jquery-validate@1.21.0",
+      "destination": "wwwroot/lib/jquery-validate/"
+    },
+    {
+      "library": "toastr.js@2.1.4",
+      "destination": "wwwroot/lib/toastr.js/"
+    }
+  ]
+}
